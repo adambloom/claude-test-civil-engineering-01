@@ -1,0 +1,36 @@
+#,Field Name,Definition,Parcel 1,Parcel 2,Parcel 3,Parcel 4,Parcel 5,Parcel 6,Parcel 7
+1,OBJECTID,System-generated unique row identifier assigned by the geodatabase.,10241,10388,10512,10677,10844,11002,11189
+2,PIN,Parcel Identification Number — the primary tax map reference for the property.,9999-00-1234,9999-00-5678,9999-00-9012,9999-00-3456,9999-00-7890,9999-00-2345,9999-00-6789
+3,REID,Real Estate ID — the county assessor's unique key linking the parcel to CAMA tax records.,0099001234000,0099005678000,0099009012000,0099003456000,0099007890000,0099002345000,0099006789000
+4,PROPERTY_OWNER,Name of the current owner of record as listed in CAMA.,SMITH JOHN A & MARY B,BLUE RIDGE LAND TRUST LLC,HENDERSON CO CONSERVATION TRUST,JOHNSON ROBERT & CAROL,RIVER BEND PROPERTIES INC,NC WILDLIFE RESOURCES COMMISSION,MOUNTAIN HERITAGE FARMS LLC
+5,PROPERTY_DESCR,Legal description of the property as recorded in the deed or plat.,BEAR CREEK ESTATES LOT 4,TR 2 SURVEY DB 889 PG 44,FRENCH BROAD RIPARIAN TR,HIGHLAND FARMS TRACT A,INDUSTRIAL PARK LOT 7,PUBLIC ACCESS AREA TR 1,MHF HOLDINGS TR 3
+6,LOCATION_ADDR,Physical situs (street) address of the parcel.,101 BEAR CREEK RD,WEAVER RD,FRENCH BROAD LN,460 HIGHLAND FARMS RD,200 INDUSTRIAL PARK DR,MILLS RIVER RECREATION AREA,880 SOUTH MILLS RIVER RD
+7,CITY,Municipality or city jurisdiction the parcel falls within (e.g. MILLS RIVER).,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER
+8,TOWNSHIP,Civil township in which the parcel is located.,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER
+9,LAND_CLASS,"Land use classification code (e.g. residential, commercial, agricultural) from CAMA.",RES,AG,EX,RES,COM,EX,AG
+10,ACREAGE,Deeded acreage as recorded in the legal description or deed.,32.15,47.82,55.4,38.67,42.3,58.91,34.05
+11,CALCULATED_ACRES,GIS-computed acreage derived from the parcel polygon geometry.,32.09,47.76,55.33,38.71,42.25,58.85,34.0
+12,DEEDED_ACRES,"Acreage stated in the recorded deed, may differ from GIS-calculated value.",32.15,47.82,55.4,38.67,42.3,58.91,34.05
+13,ZONING,Current zoning district designation applicable to the parcel.,R2,A1,GC,R2,I1,GC,A1
+14,LAND_VALUE,"Assessed value of the land component only, used for property tax billing.",128600,191280,221600,154680,845800,235640,136200
+15,BLDG_VALUE,Assessed value of all improvements (buildings) on the parcel.,385000,0,0,622000,2100000,45000,289000
+16,TOTAL_VALUE,Total assessed value (land + improvements) for property tax purposes.,513600,191280,221600,776680,2945800,280640,425200
+17,SALE_DATE,Date of the most recent arms-length sale recorded for the parcel.,1609459200000,,1483228800000,1546300800000,1514764800000,,1577836800000
+18,SALE_PRICE,Price paid in the most recent recorded sale.,510000,,1,765000,2800000,,420000
+19,DEED_BOOK,Deed book number in the Register of Deeds where the current deed is recorded.,1423,0889,1199,1388,1361,0744,1412
+20,DEED_PAGE,Page number within the deed book for the current recorded deed.,0217,0044,0788,0522,0034,0291,0655
+21,SUBDIVISION,"Name of the recorded subdivision plat the lot is part of, if any.",BEAR CREEK ESTATES,,,HIGHLAND FARMS,MILLS RIVER INDUSTRIAL PARK,,
+22,FLOOD_ZONE,"FEMA flood zone designation (e.g. AE, X) from the effective FIRM panel.",X,AE,AE,X,X,AE,X
+23,YEAR_BUILT,Year the primary structure was built or substantially improved.,2004,,,2001,2008,1998,1978
+24,HEATED_AREA,Total heated (conditioned) square footage of the primary building.,2840,,,3610,42000,,1920
+25,NBR_BLDGS,Number of primary structures or buildings recorded on the parcel.,1,0,0,2,3,1,2
+26,MAIL_ADDR1,First line of the owner's mailing address.,101 BEAR CREEK RD,PO BOX 1441,100 NORTH KING ST STE 310,460 HIGHLAND FARMS RD,PO BOX 5100,1701 MAIL SERVICE CTR,880 S MILLS RIVER RD
+27,MAIL_CITY,City portion of the owner's mailing address.,MILLS RIVER,HENDERSONVILLE,HENDERSONVILLE,MILLS RIVER,ASHEVILLE,RALEIGH,MILLS RIVER
+28,MAIL_STATE,State abbreviation of the owner's mailing address.,NC,NC,NC,NC,NC,NC,NC
+29,MAIL_ZIP,ZIP code of the owner's mailing address.,28759,28793,28792,28759,28813,27699,28759
+30,FIRE_DISTRICT,Name of the fire service district responsible for this parcel.,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER,MILLS RIVER
+31,ETJ,Extraterritorial Jurisdiction indicator — flags parcels within a municipality's planning ETJ.,MILLS RIVER,MILLS RIVER,,MILLS RIVER,MILLS RIVER,,
+32,PERMIT_DATE,Date of the most recent building or improvement permit issued for this parcel.,,,,1577836800000,1609459200000,,
+33,PERMIT_NUMBER,"Number of the most recent permit, used to cross-reference permit records.",,,,B2020-00441,B2021-00112,,
+34,SHAPE_Area,Area of the parcel polygon computed from the geometry in the layer's units.,1400542.3,2083123.6,2413656.9,1685322.1,1842768.5,2566854.2,1483056.8
+35,SHAPE_Length,Perimeter of the parcel polygon in the layer's linear units.,6842.1,9124.4,10341.7,7633.9,8012.3,11088.6,7201.4
